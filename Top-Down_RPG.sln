@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{1FB14E17-ACED-6B78-3BE3-59EB99EDCC16}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NavMeshComponents", "NavMeshComponents.csproj", "{14AC16EC-93E9-A48B-37AA-0EF6996B854B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{59A1E567-D336-6302-C8BF-9A3A888A9C4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NavMeshComponentsEditor", "NavMeshComponentsEditor.csproj", "{809CB46D-1181-8EB0-B149-371FC62FD06C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1FB14E17-ACED-6B78-3BE3-59EB99EDCC16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1FB14E17-ACED-6B78-3BE3-59EB99EDCC16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1FB14E17-ACED-6B78-3BE3-59EB99EDCC16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1FB14E17-ACED-6B78-3BE3-59EB99EDCC16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14AC16EC-93E9-A48B-37AA-0EF6996B854B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14AC16EC-93E9-A48B-37AA-0EF6996B854B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14AC16EC-93E9-A48B-37AA-0EF6996B854B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14AC16EC-93E9-A48B-37AA-0EF6996B854B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59A1E567-D336-6302-C8BF-9A3A888A9C4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59A1E567-D336-6302-C8BF-9A3A888A9C4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59A1E567-D336-6302-C8BF-9A3A888A9C4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59A1E567-D336-6302-C8BF-9A3A888A9C4F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{809CB46D-1181-8EB0-B149-371FC62FD06C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{809CB46D-1181-8EB0-B149-371FC62FD06C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{809CB46D-1181-8EB0-B149-371FC62FD06C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{809CB46D-1181-8EB0-B149-371FC62FD06C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

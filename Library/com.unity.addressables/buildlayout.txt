@@ -1,0 +1,117 @@
+WARNING! The formatting in this file may change in future package versions.
+Unity Version: 6000.3.9f1
+com.unity.addressables: 2.8.1
+Summary
+	Addressable Groups: 3
+	Explicit Assets Addressed: 11
+	Total Bundle: 4 (0 Scene Bundles, 4 Non-Scene Bundles)
+	Total Build Size: 736.07KB
+	Total MonoScript Size: 800B
+	Total AssetBundle Object Size: 3.2KB
+
+Group Items Group (Bundles: 1, Total Size: 262.45KB, Explicit Asset Count: 4)
+	Schemas
+		BundledAssetGroupSchema (InternalBundleIdMode: GroupGuidProjectIdHash, Compression: LZ4, IncludeAddressInCatalog: True, IncludeGUIDInCatalog: True, IncludeLabelsInCatalog: True, InternalIdNamingMode: FullPath, AssetBundledCacheClearBehavior: ClearWhenSpaceIsNeededInCache, IncludeInBuild: True, BundledAssetProviderType: UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider, StripDownloadOptions: False, ForceUniqueProvider: False, UseAssetBundleCache: True, UseAssetBundleCrc: True, UseAssetBundleCrcForCachedBundles: True, UseUnityWebRequestForLocalBundles: False, Timeout: 0, ChunkedTransfer: False, RedirectLimit: -1, RetryCount: 0, BuildPath: Library/com.unity.addressables/aa/Windows/StandaloneWindows, LoadPath: {UnityEngine.AddressableAssets.Addressables.RuntimePath}/StandaloneWindows, PackingMode: PackTogether, AssetBundleProviderType: UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider, UseDefaultSchemaSettings: False, SelectedPathPairIndex: 0, BundleNaming: AppendHash, AssetLoadMode: RequestedAssetAndDependencies)
+		ContentUpdateGroupSchema (StaticContent: False)
+	Archive itemsgroup_assets_all_817a82b5c855b8fcb349273798e4ddd0.bundle (Size: 262.45KB, Compression: Lz4HC, Asset Bundle Object Size: 692B)
+		Bundle Dependencies: 
+		Expanded Bundle Dependencies: 
+		Explicit Assets
+			Assets/Sprites/Item/PWR_Amp.png (Total Size: 89.56KB, Size from Objects: 1.67KB, Size from Streamed Data: 87.89KB, File Index: 0, Addressable Name: PWR_Amp)
+			Assets/Sprites/Item/Digital_Rose.png (Total Size: 264.34KB, Size from Objects: 680B, Size from Streamed Data: 263.67KB, File Index: 0, Addressable Name: Digital_Rose)
+			Assets/Sprites/Item/END_Amp.png (Total Size: 89.48KB, Size from Objects: 1.59KB, Size from Streamed Data: 87.89KB, File Index: 0, Addressable Name: END_Amp)
+			Assets/Sprites/Item/AGL_Amp.png (Total Size: 89.53KB, Size from Objects: 1.64KB, Size from Streamed Data: 87.89KB, File Index: 0, Addressable Name: AGL_Amp)
+		Files:
+			File 0 (MonoScripts: 0, MonoScript Size: 0B)
+				CAB-75120fbde61803dfb3329ebfd0b0eb90 (Size: 16.8KB)
+				CAB-75120fbde61803dfb3329ebfd0b0eb90.resS (Size: 527.34KB)
+				Data From Other Assets (0)
+Group Abilities Group (Bundles: 1, Total Size: 452.58KB, Explicit Asset Count: 7)
+	Schemas
+		BundledAssetGroupSchema (InternalBundleIdMode: GroupGuidProjectIdHash, Compression: LZ4, IncludeAddressInCatalog: True, IncludeGUIDInCatalog: True, IncludeLabelsInCatalog: True, InternalIdNamingMode: FullPath, AssetBundledCacheClearBehavior: ClearWhenSpaceIsNeededInCache, IncludeInBuild: True, BundledAssetProviderType: UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider, StripDownloadOptions: False, ForceUniqueProvider: False, UseAssetBundleCache: True, UseAssetBundleCrc: True, UseAssetBundleCrcForCachedBundles: True, UseUnityWebRequestForLocalBundles: False, Timeout: 0, ChunkedTransfer: False, RedirectLimit: -1, RetryCount: 0, BuildPath: Library/com.unity.addressables/aa/Windows/StandaloneWindows, LoadPath: {UnityEngine.AddressableAssets.Addressables.RuntimePath}/StandaloneWindows, PackingMode: PackTogether, AssetBundleProviderType: UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider, UseDefaultSchemaSettings: False, SelectedPathPairIndex: 0, BundleNaming: AppendHash, AssetLoadMode: RequestedAssetAndDependencies)
+		ContentUpdateGroupSchema (StaticContent: False)
+	Archive abilitiesgroup_assets_all_bfa32c0418f4c8a3bde14876a01ab0d4.bundle (Size: 452.58KB, Compression: Lz4HC, Asset Bundle Object Size: 2.19KB)
+		Bundle Dependencies: 4b69191d43e940ecec718023ecdc8c03_unitybuiltinassets_547afbe4ff5d295571819eb9ed2d3989.bundle, 4b69191d43e940ecec718023ecdc8c03_monoscripts_d1e9087fb4414a6cb7c080def4d63103.bundle
+		Expanded Bundle Dependencies: 
+		Explicit Assets
+			Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab (Total Size: 618B, Size from Objects: 618B, Size from Streamed Data: 0B, File Index: 0, Addressable Name: Neutrino Flash)
+				Internal References: Assets/Animations/Effects/Neutrino Flash/NeutrinoFlash.controller, Assets/Animations/Effects/Neutrino Flash/Flash.anim, Assets/Sprites/Effects/Enemy Hit Spark/EnemyHitSpark_1.png, Assets/Sprites/Transparent.png, Assets/Sprites/Effects/Enemy Hit Spark/EnemyHitSpark_3.png, Assets/Sprites/Effects/Enemy Hit Spark/EnemyHitSpark_4.png, Assets/Sprites/Effects/Enemy Hit Spark/EnemyHitSpark_2.png, Assets/Animations/Effects/Neutrino Flash/Explode.anim, Assets/Sprites/Effects/Explosion/Frames/Explosion_7.png, Assets/Sprites/Effects/Explosion/Frames/Explosion_5.png, Assets/Sprites/Effects/Explosion/Frames/Explosion_1.png, Assets/Sprites/Effects/Explosion/Frames/Explosion_2.png, Assets/Sprites/Effects/Explosion/Frames/Explosion_4.png, Assets/Sprites/Effects/Explosion/Frames/Explosion_6.png, Assets/Sprites/Effects/Explosion/Frames/Explosion_8.png, Assets/Sprites/Effects/Explosion/Frames/Explosion_3.png, Resources/unity_builtin_extra
+			Assets/Prefabs/Battle/UI/DamageCanvas.prefab (Total Size: 758B, Size from Objects: 758B, Size from Streamed Data: 0B, File Index: 0, Addressable Name: DamageCanvas)
+			Assets/Prefabs/Battle/Abilities/Transfusion.prefab (Total Size: 203B, Size from Objects: 203B, Size from Streamed Data: 0B, File Index: 0, Addressable Name: Transfusion)
+			Assets/Prefabs/Battle/Abilities/Viper Rush.prefab (Total Size: 2.24KB, Size from Objects: 2.24KB, Size from Streamed Data: 0B, File Index: 0, Addressable Name: Viper Rush)
+				Internal References: Resources/unity_builtin_extra, Assets/Animations/Effects/Slash/Slash.controller, Assets/Animations/Effects/Slash/SlashSpark.anim, Assets/Sprites/Effects/Slash Spark/SlashSpark_4.png, Assets/Sprites/Effects/Slash Spark/SlashSpark_3.png, Assets/Sprites/Effects/Slash Spark/SlashSpark_2.png, Assets/Sprites/Effects/Slash Spark/SlashSpark_1.png
+			Assets/Prefabs/Battle/Abilities/HealSingle.prefab (Total Size: 203B, Size from Objects: 203B, Size from Streamed Data: 0B, File Index: 0, Addressable Name: HealSingle)
+			Assets/Prefabs/Battle/Abilities/HealTeam.prefab (Total Size: 199B, Size from Objects: 199B, Size from Streamed Data: 0B, File Index: 0, Addressable Name: HealTeam)
+			Assets/Prefabs/Battle/Abilities/BasicAttack.prefab (Total Size: 618B, Size from Objects: 618B, Size from Streamed Data: 0B, File Index: 0, Addressable Name: BasicAttack)
+				Internal References: Resources/unity_builtin_extra, Assets/Animations/Effects/Slash/Slash.controller, Assets/Animations/Effects/Slash/SlashSpark.anim, Assets/Sprites/Effects/Slash Spark/SlashSpark_4.png, Assets/Sprites/Effects/Slash Spark/SlashSpark_3.png, Assets/Sprites/Effects/Slash Spark/SlashSpark_2.png, Assets/Sprites/Effects/Slash Spark/SlashSpark_1.png
+		Files:
+			File 0 (MonoScripts: 0, MonoScript Size: 0B)
+				CAB-d050d8757bb651d52435937e167546d2 (Size: 138.64KB)
+				CAB-d050d8757bb651d52435937e167546d2.resS (Size: 9.3MB)
+				Data From Other Assets (22)
+					Assets/Sprites/Effects/Enemy Hit Spark/EnemyHitSpark_3.png (Size: 690.16KB, Size from Objects: 15.16KB, Size from Streamed Data: 675KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Enemy Hit Spark/EnemyHitSpark_2.png (Size: 683.46KB, Size from Objects: 8.46KB, Size from Streamed Data: 675KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Explosion/Frames/Explosion_2.png (Size: 88.93KB, Size from Objects: 1.04KB, Size from Streamed Data: 87.89KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Animations/Effects/Slash/SlashSpark.anim (Size: 2.39KB, Size from Objects: 2.39KB, Size from Streamed Data: 0B, Object Count: 1)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Viper Rush.prefab, Assets/Prefabs/Battle/Abilities/BasicAttack.prefab
+					Assets/Sprites/Effects/Explosion/Frames/Explosion_8.png (Size: 90.96KB, Size from Objects: 3.07KB, Size from Streamed Data: 87.89KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Slash Spark/SlashSpark_1.png (Size: 1.47MB, Size from Objects: 1.04KB, Size from Streamed Data: 1.47MB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Viper Rush.prefab, Assets/Prefabs/Battle/Abilities/BasicAttack.prefab
+					Assets/Sprites/Effects/Enemy Hit Spark/EnemyHitSpark_4.png (Size: 684.79KB, Size from Objects: 9.79KB, Size from Streamed Data: 675KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Animations/Effects/Slash/Slash.controller (Size: 424B, Size from Objects: 424B, Size from Streamed Data: 0B, Object Count: 1)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Viper Rush.prefab, Assets/Prefabs/Battle/Abilities/BasicAttack.prefab
+					Assets/Sprites/Effects/Explosion/Frames/Explosion_5.png (Size: 89.38KB, Size from Objects: 1.48KB, Size from Streamed Data: 87.89KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Enemy Hit Spark/EnemyHitSpark_1.png (Size: 678.11KB, Size from Objects: 3.11KB, Size from Streamed Data: 675KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Slash Spark/SlashSpark_2.png (Size: 1.47MB, Size from Objects: 2.27KB, Size from Streamed Data: 1.47MB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Viper Rush.prefab, Assets/Prefabs/Battle/Abilities/BasicAttack.prefab
+					Assets/Sprites/Effects/Explosion/Frames/Explosion_7.png (Size: 92.28KB, Size from Objects: 4.39KB, Size from Streamed Data: 87.89KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Explosion/Frames/Explosion_1.png (Size: 88.93KB, Size from Objects: 1.04KB, Size from Streamed Data: 87.89KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Slash Spark/SlashSpark_4.png (Size: 1.47MB, Size from Objects: 1.22KB, Size from Streamed Data: 1.47MB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Viper Rush.prefab, Assets/Prefabs/Battle/Abilities/BasicAttack.prefab
+					Assets/Sprites/Effects/Explosion/Frames/Explosion_3.png (Size: 88.91KB, Size from Objects: 1.02KB, Size from Streamed Data: 87.89KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Explosion/Frames/Explosion_4.png (Size: 88.95KB, Size from Objects: 1.06KB, Size from Streamed Data: 87.89KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Animations/Effects/Neutrino Flash/Explode.anim (Size: 2.85KB, Size from Objects: 2.85KB, Size from Streamed Data: 0B, Object Count: 1)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Explosion/Frames/Explosion_6.png (Size: 89.75KB, Size from Objects: 1.86KB, Size from Streamed Data: 87.89KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Animations/Effects/Neutrino Flash/NeutrinoFlash.controller (Size: 604B, Size from Objects: 604B, Size from Streamed Data: 0B, Object Count: 1)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Sprites/Effects/Slash Spark/SlashSpark_3.png (Size: 1.47MB, Size from Objects: 1.4KB, Size from Streamed Data: 1.47MB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Viper Rush.prefab, Assets/Prefabs/Battle/Abilities/BasicAttack.prefab
+					Assets/Sprites/Transparent.png (Size: 88.52KB, Size from Objects: 644B, Size from Streamed Data: 87.89KB, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+					Assets/Animations/Effects/Neutrino Flash/Flash.anim (Size: 2.46KB, Size from Objects: 2.46KB, Size from Streamed Data: 0B, Object Count: 1)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab
+Group Built In Data (Bundles: 0, Total Size: 0B, Explicit Asset Count: 0)
+	Schemas
+		PlayerDataGroupSchema (IncludeResourcesFolders: True, IncludeBuildSettingsScenes: True)
+BuiltIn Bundles
+	Archive 4b69191d43e940ecec718023ecdc8c03_unitybuiltinassets_547afbe4ff5d295571819eb9ed2d3989.bundle (Size: 19KB, Compression: Lz4HC, Asset Bundle Object Size: 180B)
+		Bundle Dependencies: 
+		Expanded Bundle Dependencies: 
+		Explicit Assets
+		Files:
+			File 0 (MonoScripts: 0, MonoScript Size: 0B)
+				CAB-a79ffc2784dca1867c6953b7043e0d45 (Size: 86.19KB)
+				Data From Other Assets (1)
+					Resources/unity_builtin_extra (Size: 5.58KB, Size from Objects: 5.58KB, Size from Streamed Data: 0B, Object Count: 2)
+						Referencing Assets: Assets/Prefabs/Battle/Abilities/Neutrino Flash.prefab, Assets/Prefabs/Battle/Abilities/Viper Rush.prefab, Assets/Prefabs/Battle/Abilities/BasicAttack.prefab
+	Archive 4b69191d43e940ecec718023ecdc8c03_monoscripts_d1e9087fb4414a6cb7c080def4d63103.bundle (Size: 2.04KB, Compression: Lz4HC, Asset Bundle Object Size: 164B)
+		Bundle Dependencies: 
+		Expanded Bundle Dependencies: 
+		Explicit Assets
+		Files:
+			File 0 (MonoScripts: 10, MonoScript Size: 800B)
+				CAB-8c7ed44469ac155f8be35cb3f9195d22 (Size: 4.79KB)
+				Data From Other Assets (0)

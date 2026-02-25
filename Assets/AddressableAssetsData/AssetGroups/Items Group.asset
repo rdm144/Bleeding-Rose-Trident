@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Items Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Items Group
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 6907835a52aa84148a28d0b37b217a73
+  m_SerializeEntries:
+  - m_GUID: 3534e7d1e8e095a40b0c059a9aa65661
+    m_Address: PWR_Amp
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    m_mainAssetType: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+  - m_GUID: 64ea78e921273974689bf22d9ef7b87f
+    m_Address: Digital_Rose
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    m_mainAssetType: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+  - m_GUID: d08f5c2ff726e9748b5199310eb994ba
+    m_Address: END_Amp
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    m_mainAssetType: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+  - m_GUID: f201cc94b7ad20f4d8faa4a2473dcd7d
+    m_Address: AGL_Amp
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    m_mainAssetType: UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: b10d1ed8b1bc86b4fa5595212ae2025e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: a8500a3e7c7df864e85613afd7bab415, type: 2}
+    - {fileID: 11400000, guid: c7e95d1ccdbe696458b3b9cfc5bc5dab, type: 2}

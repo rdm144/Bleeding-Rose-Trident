@@ -1,0 +1,1523 @@
+fileFormatVersion: 2
+guid: 4d01bcfcee5edb243a11a968f2980c64
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: OGPlayerDonutSteel_0
+  - first:
+      213: 21300002
+    second: OGPlayerDonutSteel_1
+  - first:
+      213: 21300004
+    second: OGPlayerDonutSteel_2
+  - first:
+      213: 21300006
+    second: OGPlayerDonutSteel_3
+  - first:
+      213: 21300008
+    second: OGPlayerDonutSteel_4
+  - first:
+      213: 21300010
+    second: OGPlayerDonutSteel_5
+  - first:
+      213: 21300012
+    second: OGPlayerDonutSteel_6
+  - first:
+      213: 21300014
+    second: OGPlayerDonutSteel_7
+  - first:
+      213: 21300016
+    second: OGPlayerDonutSteel_8
+  - first:
+      213: 21300018
+    second: OGPlayerDonutSteel_9
+  - first:
+      213: 21300020
+    second: OGPlayerDonutSteel_10
+  - first:
+      213: 21300022
+    second: OGPlayerDonutSteel_11
+  - first:
+      213: 21300024
+    second: OGPlayerDonutSteel_12
+  - first:
+      213: 21300026
+    second: OGPlayerDonutSteel_13
+  - first:
+      213: 21300028
+    second: OGPlayerDonutSteel_14
+  - first:
+      213: 21300030
+    second: OGPlayerDonutSteel_15
+  - first:
+      213: 21300032
+    second: OGPlayerDonutSteel_16
+  - first:
+      213: 21300034
+    second: OGPlayerDonutSteel_17
+  - first:
+      213: 21300036
+    second: OGPlayerDonutSteel_18
+  - first:
+      213: 21300038
+    second: OGPlayerDonutSteel_19
+  - first:
+      213: 21300040
+    second: OGPlayerDonutSteel_20
+  - first:
+      213: 21300042
+    second: OGPlayerDonutSteel_21
+  - first:
+      213: 21300044
+    second: OGPlayerDonutSteel_22
+  - first:
+      213: 21300046
+    second: OGPlayerDonutSteel_23
+  - first:
+      213: 21300048
+    second: OGPlayerDonutSteel_24
+  - first:
+      213: 21300050
+    second: OGPlayerDonutSteel_25
+  - first:
+      213: 21300052
+    second: OGPlayerDonutSteel_26
+  - first:
+      213: 21300054
+    second: OGPlayerDonutSteel_27
+  - first:
+      213: 21300056
+    second: OGPlayerDonutSteel_28
+  - first:
+      213: 21300058
+    second: OGPlayerDonutSteel_29
+  - first:
+      213: 21300060
+    second: OGPlayerDonutSteel_30
+  - first:
+      213: 21300062
+    second: OGPlayerDonutSteel_31
+  - first:
+      213: 21300064
+    second: OGPlayerDonutSteel_32
+  - first:
+      213: 21300066
+    second: OGPlayerDonutSteel_33
+  - first:
+      213: 21300068
+    second: OGPlayerDonutSteel_34
+  - first:
+      213: 21300070
+    second: OGPlayerDonutSteel_35
+  - first:
+      213: 21300072
+    second: OGPlayerDonutSteel_36
+  - first:
+      213: 21300074
+    second: OGPlayerDonutSteel_37
+  - first:
+      213: 21300076
+    second: OGPlayerDonutSteel_38
+  - first:
+      213: 21300078
+    second: OGPlayerDonutSteel_39
+  - first:
+      213: 21300080
+    second: OGPlayerDonutSteel_40
+  - first:
+      213: 21300082
+    second: OGPlayerDonutSteel_41
+  - first:
+      213: 21300084
+    second: OGPlayerDonutSteel_42
+  - first:
+      213: 21300086
+    second: OGPlayerDonutSteel_43
+  - first:
+      213: 21300088
+    second: OGPlayerDonutSteel_44
+  - first:
+      213: 21300090
+    second: OGPlayerDonutSteel_45
+  - first:
+      213: 21300092
+    second: OGPlayerDonutSteel_46
+  - first:
+      213: 21300094
+    second: OGPlayerDonutSteel_47
+  - first:
+      213: 21300096
+    second: OGPlayerDonutSteel_48
+  - first:
+      213: 21300098
+    second: OGPlayerDonutSteel_49
+  - first:
+      213: 21300100
+    second: OGPlayerDonutSteel_50
+  - first:
+      213: 21300102
+    second: OGPlayerDonutSteel_51
+  - first:
+      213: 21300104
+    second: OGPlayerDonutSteel_52
+  - first:
+      213: 21300106
+    second: OGPlayerDonutSteel_53
+  - first:
+      213: 21300108
+    second: OGPlayerDonutSteel_54
+  - first:
+      213: 21300110
+    second: OGPlayerDonutSteel_55
+  - first:
+      213: 21300112
+    second: OGPlayerDonutSteel_56
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: -3
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 16
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_0
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 883
+        width: 56
+        height: 163
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02305410000000000800000000000000
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_1
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 880
+        width: 55
+        height: 164
+      alignment: 9
+      pivot: {x: 0.58028734, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22305410000000000800000000000000
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_2
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 877
+        width: 55
+        height: 166
+      alignment: 9
+      pivot: {x: 0.55218726, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42305410000000000800000000000000
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_3
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 876
+        width: 59
+        height: 168
+      alignment: 9
+      pivot: {x: 0.49251646, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62305410000000000800000000000000
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 682
+        width: 73
+        height: 150
+      alignment: 9
+      pivot: {x: 0.59376043, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82305410000000000800000000000000
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_5
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 692
+        width: 55
+        height: 146
+      alignment: 9
+      pivot: {x: 0.504015, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2305410000000000800000000000000
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_6
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 673
+        width: 73
+        height: 163
+      alignment: 9
+      pivot: {x: 0.52722085, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2305410000000000800000000000000
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_7
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 686
+        width: 73
+        height: 153
+      alignment: 9
+      pivot: {x: 0.36087245, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2305410000000000800000000000000
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_8
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 695
+        width: 61
+        height: 142
+      alignment: 9
+      pivot: {x: 0.49638093, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03305410000000000800000000000000
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_9
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 670
+        width: 68
+        height: 163
+      alignment: 9
+      pivot: {x: 0.42207426, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23305410000000000800000000000000
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_10
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 494
+        width: 87
+        height: 146
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43305410000000000800000000000000
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_11
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 500
+        width: 94
+        height: 141
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63305410000000000800000000000000
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_12
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 480
+        width: 89
+        height: 157
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83305410000000000800000000000000
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_13
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 487
+        width: 73
+        height: 150
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3305410000000000800000000000000
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_14
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 502
+        width: 93
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3305410000000000800000000000000
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_15
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 484
+        width: 98
+        height: 148
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3305410000000000800000000000000
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_16
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 288
+        width: 72
+        height: 158
+      alignment: 9
+      pivot: {x: 0.3774412, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04305410000000000800000000000000
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_17
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 303
+        width: 102
+        height: 142
+      alignment: 9
+      pivot: {x: 0.57010454, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24305410000000000800000000000000
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_18
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 281
+        width: 100
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5775928, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44305410000000000800000000000000
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_19
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 283
+        width: 76
+        height: 159
+      alignment: 9
+      pivot: {x: 0.3878953, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64305410000000000800000000000000
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_20
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 299
+        width: 106
+        height: 143
+      alignment: 9
+      pivot: {x: 0.6535777, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84305410000000000800000000000000
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_21
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 294
+        width: 100
+        height: 142
+      alignment: 9
+      pivot: {x: 0.58063537, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4305410000000000800000000000000
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_22
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 74
+        width: 66
+        height: 156
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4305410000000000800000000000000
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_23
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 77
+        width: 93
+        height: 153
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4305410000000000800000000000000
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_24
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 78
+        width: 95
+        height: 146
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05305410000000000800000000000000
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_25
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 72
+        width: 89
+        height: 162
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25305410000000000800000000000000
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_26
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 80
+        width: 93
+        height: 153
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45305410000000000800000000000000
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_27
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 86
+        width: 93
+        height: 142
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65305410000000000800000000000000
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_28
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 873
+        width: 59
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5037428, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85305410000000000800000000000000
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_29
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 874
+        width: 55
+        height: 166
+      alignment: 9
+      pivot: {x: 0.47992942, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5305410000000000800000000000000
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_30
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 877
+        width: 55
+        height: 164
+      alignment: 9
+      pivot: {x: 0.39562768, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5305410000000000800000000000000
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_31
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 662
+        width: 68
+        height: 163
+      alignment: 9
+      pivot: {x: 0.5746783, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5305410000000000800000000000000
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_32
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 687
+        width: 61
+        height: 142
+      alignment: 9
+      pivot: {x: 0.4963799, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06305410000000000800000000000000
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_33
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 678
+        width: 73
+        height: 153
+      alignment: 9
+      pivot: {x: 0.6361034, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26305410000000000800000000000000
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_34
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 665
+        width: 73
+        height: 163
+      alignment: 9
+      pivot: {x: 0.469755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46305410000000000800000000000000
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_35
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 684
+        width: 55
+        height: 146
+      alignment: 9
+      pivot: {x: 0.49197, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66305410000000000800000000000000
+      internalID: 21300070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_36
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 674
+        width: 73
+        height: 150
+      alignment: 9
+      pivot: {x: 0.3941433, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86305410000000000800000000000000
+      internalID: 21300072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_37
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 481
+        width: 98
+        height: 148
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6305410000000000800000000000000
+      internalID: 21300074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_38
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 499
+        width: 93
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6305410000000000800000000000000
+      internalID: 21300076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_39
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 484
+        width: 73
+        height: 150
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6305410000000000800000000000000
+      internalID: 21300078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_40
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 477
+        width: 89
+        height: 157
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07305410000000000800000000000000
+      internalID: 21300080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_41
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 497
+        width: 94
+        height: 141
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27305410000000000800000000000000
+      internalID: 21300082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_42
+      rect:
+        serializedVersion: 2
+        x: 1763
+        y: 491
+        width: 87
+        height: 146
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47305410000000000800000000000000
+      internalID: 21300084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_43
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 296
+        width: 100
+        height: 142
+      alignment: 9
+      pivot: {x: 0.43001464, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67305410000000000800000000000000
+      internalID: 21300086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_44
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 301
+        width: 106
+        height: 143
+      alignment: 9
+      pivot: {x: 0.34355193, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87305410000000000800000000000000
+      internalID: 21300088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_45
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 285
+        width: 76
+        height: 159
+      alignment: 9
+      pivot: {x: 0.6101026, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7305410000000000800000000000000
+      internalID: 21300090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_46
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 283
+        width: 100
+        height: 159
+      alignment: 9
+      pivot: {x: 0.42545044, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7305410000000000800000000000000
+      internalID: 21300092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_47
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 305
+        width: 102
+        height: 142
+      alignment: 9
+      pivot: {x: 0.43437046, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7305410000000000800000000000000
+      internalID: 21300094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_48
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 290
+        width: 72
+        height: 158
+      alignment: 9
+      pivot: {x: 0.6204461, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08305410000000000800000000000000
+      internalID: 21300096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_49
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 98
+        width: 93
+        height: 142
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28305410000000000800000000000000
+      internalID: 21300098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_50
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 92
+        width: 93
+        height: 153
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48305410000000000800000000000000
+      internalID: 21300100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_51
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 84
+        width: 89
+        height: 162
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68305410000000000800000000000000
+      internalID: 21300102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_52
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 90
+        width: 95
+        height: 146
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88305410000000000800000000000000
+      internalID: 21300104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_53
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 89
+        width: 93
+        height: 153
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8305410000000000800000000000000
+      internalID: 21300106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_54
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 86
+        width: 66
+        height: 156
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8305410000000000800000000000000
+      internalID: 21300108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_55
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 879
+        width: 56
+        height: 163
+      alignment: 9
+      pivot: {x: 0.48817226, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8305410000000000800000000000000
+      internalID: 21300110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: OGPlayerDonutSteel_56
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 867
+        width: 76
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09305410000000000800000000000000
+      internalID: 21300112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      OGPlayerDonutSteel_3: 21300006
+      OGPlayerDonutSteel_15: 21300030
+      OGPlayerDonutSteel_20: 21300040
+      OGPlayerDonutSteel_8: 21300016
+      OGPlayerDonutSteel_19: 21300038
+      OGPlayerDonutSteel_46: 21300092
+      OGPlayerDonutSteel_45: 21300090
+      OGPlayerDonutSteel_38: 21300076
+      OGPlayerDonutSteel_55: 21300110
+      OGPlayerDonutSteel_26: 21300052
+      OGPlayerDonutSteel_17: 21300034
+      OGPlayerDonutSteel_24: 21300048
+      OGPlayerDonutSteel_9: 21300018
+      OGPlayerDonutSteel_10: 21300020
+      OGPlayerDonutSteel_56: 21300112
+      OGPlayerDonutSteel_12: 21300024
+      OGPlayerDonutSteel_50: 21300100
+      OGPlayerDonutSteel_11: 21300022
+      OGPlayerDonutSteel_36: 21300072
+      OGPlayerDonutSteel_21: 21300042
+      OGPlayerDonutSteel_40: 21300080
+      OGPlayerDonutSteel_31: 21300062
+      OGPlayerDonutSteel_6: 21300012
+      OGPlayerDonutSteel_42: 21300084
+      OGPlayerDonutSteel_52: 21300104
+      OGPlayerDonutSteel_48: 21300096
+      OGPlayerDonutSteel_32: 21300064
+      OGPlayerDonutSteel_1: 21300002
+      OGPlayerDonutSteel_2: 21300004
+      OGPlayerDonutSteel_13: 21300026
+      OGPlayerDonutSteel_54: 21300108
+      OGPlayerDonutSteel_27: 21300054
+      OGPlayerDonutSteel_49: 21300098
+      OGPlayerDonutSteel_53: 21300106
+      OGPlayerDonutSteel_34: 21300068
+      OGPlayerDonutSteel_35: 21300070
+      OGPlayerDonutSteel_29: 21300058
+      OGPlayerDonutSteel_51: 21300102
+      OGPlayerDonutSteel_47: 21300094
+      OGPlayerDonutSteel_5: 21300010
+      OGPlayerDonutSteel_33: 21300066
+      OGPlayerDonutSteel_44: 21300088
+      OGPlayerDonutSteel_7: 21300014
+      OGPlayerDonutSteel_30: 21300060
+      OGPlayerDonutSteel_43: 21300086
+      OGPlayerDonutSteel_4: 21300008
+      OGPlayerDonutSteel_16: 21300032
+      OGPlayerDonutSteel_18: 21300036
+      OGPlayerDonutSteel_41: 21300082
+      OGPlayerDonutSteel_25: 21300050
+      OGPlayerDonutSteel_14: 21300028
+      OGPlayerDonutSteel_0: 21300000
+      OGPlayerDonutSteel_22: 21300044
+      OGPlayerDonutSteel_39: 21300078
+      OGPlayerDonutSteel_23: 21300046
+      OGPlayerDonutSteel_28: 21300056
+      OGPlayerDonutSteel_37: 21300074
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
